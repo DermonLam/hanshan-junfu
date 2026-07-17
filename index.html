@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="寒山君邸 —— 个人博客：简介、工作台、标签、职业经历、能力拼图与材料整理" />
+  <title>寒山君邸 · 个人博客</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 背景纹理 -->
+  <div class="paper-bg" aria-hidden="true"></div>
+  <div class="ink-blob ink-blob--1" aria-hidden="true"></div>
+  <div class="ink-blob ink-blob--2" aria-hidden="true"></div>
+
+  <!-- 若隐若现的行书背景 -->
+  <div class="calligraphy-bg" aria-hidden="true">
+    <span class="calli calli--1">空山新雨後　天氣晚來秋　明月松間照　清泉石上流</span>
+    <span class="calli calli--2">竹喧歸浣女　蓮動下漁舟　隨意春芳歇　王孫自可留</span>
+    <span class="calli calli--3">寒山轉蒼翠　秋水日潺湲　倚杖柴門外　臨風聽暮蟬</span>
+    <span class="calli calli--4">眾鳥高飛盡　孤雲獨去閒　相看兩不厭　只有敬亭山</span>
+    <span class="calli calli--5">君邸半山雲　閒庭花木深　煮茶邀故友　把卷坐黃昏</span>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="nav" id="nav">
+    <a href="#intro" class="nav__brand">
+      <span class="seal">寒</span>
+      <span class="nav__title">寒山君邸</span>
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#intro" class="nav__link is-active">简介</a>
+      <a href="#dashboard" class="nav__link">工作台</a>
+      <a href="#tags" class="nav__link">标签分类</a>
+      <a href="#career" class="nav__link">职业经历</a>
+      <a href="#skills" class="nav__link">能力拼图</a>
+      <a href="#materials" class="nav__link">材料整理</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- 一、个人简介 -->
+    <section class="section hero" id="intro">
+      <div class="hero__inner reveal">
+        <p class="hero__eyebrow">寒山一径 · 君邸半山</p>
+        <h1 class="hero__name">
+          <span class="hero__zh">寒山君</span>
+        </h1>
+        <p class="hero__role">写字的人 · 造物的人 · 山中读书人</p>
+        <p class="hero__desc">
+          栖居数字山林间，以文字为薪、以代码为柴。喜静好深思，
+          乐于把零散的想法整理成可以传递的秩序。此地记录我的所思、所学与所造，
+          愿与同道者共坐一席，煮茶论道。
+        </p>
+        <div class="hero__meta">
+          <span class="chip"><i class="dot"></i>坐标 · 云深处</span>
+          <span class="chip"><i class="dot"></i>身份 · 独立创作者</span>
+          <span class="chip"><i class="dot"></i>状态 · 开放合作</span>
+        </div>
+        <div class="hero__actions">
+          <a href="#dashboard" class="btn btn--primary">进入工作台</a>
+          <a href="#materials" class="btn btn--ghost">翻阅材料</a>
+        </div>
+      </div>
+      <a href="#dashboard" class="scroll-hint" aria-label="向下滚动">
+        <span>下 行</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- 二、个人工作台 -->
+    <section class="section" id="dashboard">
+      <div class="section__head reveal">
+        <span class="section__idx">壹</span>
+        <h2 class="section__title">个人工作台</h2>
+        <p class="section__sub">一处纵览全局的案头 · 数据、动态与快捷入口</p>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat">
+          <div class="stat__num" data-count="128">0</div>
+          <div class="stat__label">已发文章</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="36">0</div>
+          <div class="stat__label">项目沉淀</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="1450">0</div>
+          <div class="stat__label">读书笔记</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="9">0</div>
+          <div class="stat__label">在建计划</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <article class="card reveal">
+          <div class="card__head">
+            <h3>近期动态</h3>
+            <span class="card__tag">时间线</span>
+          </div>
+          <ul class="feed">
+            <li><span class="feed__date">07-12</span>整理《山中读书法》读书笔记第三卷</li>
+            <li><span class="feed__date">07-08</span>发布个人站点新版本 v2.0</li>
+            <li><span class="feed__date">06-30</span>开源小工具「纸鸢」到 GitHub</li>
+            <li><span class="feed__date">06-21</span>完成季度复盘与下季规划</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__head">
+            <h3>快捷入口</h3>
+            <span class="card__tag">常用</span>
+          </div>
+          <div class="quick">
+            <a class="quick__item" href="#materials"><span>笔</span>写作</a>
+            <a class="quick__item" href="#skills"><span>技</span>技能</a>
+            <a class="quick__item" href="#tags"><span>签</span>标签</a>
+            <a class="quick__item" href="#career"><span>历</span>履历</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__head">
+            <h3>在建计划</h3>
+            <span class="card__tag">进度</span>
+          </div>
+          <div class="progress">
+            <div class="progress__row">
+              <div class="progress__meta"><span>个人知识库</span><span>70%</span></div>
+              <div class="bar"><i style="--w:70%"></i></div>
+            </div>
+            <div class="progress__row">
+              <div class="progress__meta"><span>写作专栏</span><span>45%</span></div>
+              <div class="bar"><i style="--w:45%"></i></div>
+            </div>
+            <div class="progress__row">
+              <div class="progress__meta"><span>开源工具集</span><span>30%</span></div>
+              <div class="bar"><i style="--w:30%"></i></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 三、标签分类 -->
+    <section class="section" id="tags">
+      <div class="section__head reveal">
+        <span class="section__idx">贰</span>
+        <h2 class="section__title">标签分类</h2>
+        <p class="section__sub">战略管理能力的维度切片 · 按主题检索专业版图</p>
+      </div>
+
+      <div class="tag-filters reveal">
+        <button class="tag-filter is-active" data-filter="all">全部</button>
+        <button class="tag-filter" data-filter="strategy">战略</button>
+        <button class="tag-filter" data-filter="org">组织管控</button>
+        <button class="tag-filter" data-filter="capital">资本运作</button>
+        <button class="tag-filter" data-filter="research">行业研究</button>
+        <button class="tag-filter" data-filter="method">方法论</button>
+      </div>
+
+      <div class="tag-cloud reveal">
+        <span class="tag" data-cat="strategy" style="--s:1.5">企业集团战略规划</span>
+        <span class="tag" data-cat="strategy" style="--s:1.3">战略解码</span>
+        <span class="tag" data-cat="strategy" style="--s:1.2">战略复盘督导</span>
+        <span class="tag" data-cat="strategy" style="--s:1.25">DSTE 战略闭环</span>
+        <span class="tag" data-cat="org" style="--s:1.3">组织体系设计</span>
+        <span class="tag" data-cat="org" style="--s:1.15">权责界面划分</span>
+        <span class="tag" data-cat="org" style="--s:1.1">流程再造</span>
+        <span class="tag" data-cat="org" style="--s:1.1">重组整合</span>
+        <span class="tag" data-cat="capital" style="--s:1.3">港股再融资规划</span>
+        <span class="tag" data-cat="capital" style="--s:1.15">引战方案设计</span>
+        <span class="tag" data-cat="capital" style="--s:1.05">持股平台搭建</span>
+        <span class="tag" data-cat="capital" style="--s:1.1">并购标的测算</span>
+        <span class="tag" data-cat="research" style="--s:1.4">行业跟踪体系</span>
+        <span class="tag" data-cat="research" style="--s:1.3">新兴赛道研究</span>
+        <span class="tag" data-cat="research" style="--s:1.15">企业对标</span>
+        <span class="tag" data-cat="research" style="--s:1.2">国际化国别分析</span>
+        <span class="tag" data-cat="method" style="--s:1.3">BLM + BEM</span>
+        <span class="tag" data-cat="method" style="--s:1.15">价值链分析</span>
+        <span class="tag" data-cat="method" style="--s:1.2">商业模式画布</span>
+        <span class="tag" data-cat="method" style="--s:1.1">五力模型 / PEST</span>
+      </div>
+    </section>
+
+    <!-- 四、职业经历 -->
+    <section class="section" id="career">
+      <div class="section__head reveal">
+        <span class="section__idx">叁</span>
+        <h2 class="section__title">职业经历</h2>
+        <p class="section__sub">一路行来的足迹 · 每一站都留下了印记</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl tl--edu reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__time">2011 — 2015</div>
+            <h3 class="tl__title">浙江大学 · 管理学学士 <span class="tl__kind tl__kind--edu">教育</span></h3>
+            <p class="tl__org">市场营销</p>
+            <p class="tl__desc">系统修读管理学与市场营销，奠定商业分析与沟通基础。</p>
+          </div>
+        </div>
+        <div class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__time">2015/07 — 2018/06</div>
+            <h3 class="tl__title">总经理秘书 / 大客户经理 <span class="tl__kind tl__kind--work">职业</span></h3>
+            <p class="tl__org">甲方企业 · 酒店集团</p>
+            <p class="tl__desc">负责高管支持、跨部门协调与重大项目统筹；搭建高端渠道与商务资源，年新增收入近 300 万元；擅长公文撰写、汇报材料与商务沟通，适配高强度快节奏环境。</p>
+          </div>
+        </div>
+        <div class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__time">2018/06 — 2022/02</div>
+            <h3 class="tl__title">资深管理咨询顾问 <span class="tl__kind tl__kind--work">职业</span></h3>
+            <p class="tl__org">管理咨询公司</p>
+            <p class="tl__desc">独立带队操盘 6 个战略咨询项目，回款率 100%；精通战略规划、组织管控、流程再造、重组整合、国资监管与资本运作；主导多项省/市级国资企业战略项目，覆盖城综开、能源、金融、创投、酒店、盐业等行业。代表项目含山东 GH 集团（千亿省属国企）、QH 金控、深圳 WQ 发展（H 股上市）等十四五规划。</p>
+          </div>
+        </div>
+        <div class="tl tl--edu reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__time">2019 — 2022</div>
+            <h3 class="tl__title">浙江大学 · 工商管理硕士（MBA） <span class="tl__kind tl__kind--edu">教育 · 在职</span></h3>
+            <p class="tl__org">战略管理与组织运营方向</p>
+            <p class="tl__desc">系统深化战略管理与组织运营理论，与一线咨询实践相互印证，形成甲乙方双视角思维框架。</p>
+          </div>
+        </div>
+        <div class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__time">2022/08 — 至今</div>
+            <h3 class="tl__title">总部资深战略规划经理 <span class="tl__kind tl__kind--work">职业</span></h3>
+            <p class="tl__org">甲方总部</p>
+            <p class="tl__desc">从 0 到 1 搭建集团 DSTE（BLM+BEM）战略管理闭环体系，输出 3 项核心制度与标准 SOP；统筹超 20 份集团级战略报告，战略解码 100% 覆盖下属机构；从 0 到 1 搭建全业务板块行业跟踪体系，累计输出 20+ 期内参；主导社区养老、城市服务、互联网鲜花等 10+ 份新兴赛道商业分析与布局规划。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 五、能力拼图 -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__idx">肆</span>
+        <h2 class="section__title">能力拼图</h2>
+        <p class="section__sub">一块块拼合而成的自己 · 悬停可见熟练程度</p>
+      </div>
+
+      <div class="puzzle">
+        <div class="piece reveal" style="--lv:95%">
+          <div class="piece__inner">
+            <h3>战略洞察分析</h3>
+            <p>行业研究 / 企业对标 / 宏观与政策分析</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">95</span>
+          </div>
+        </div>
+        <div class="piece reveal" style="--lv:93%">
+          <div class="piece__inner">
+            <h3>战略表达与沟通</h3>
+            <p>高管汇报 / 跨部门协同 / 方案说服</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">93</span>
+          </div>
+        </div>
+        <div class="piece reveal" style="--lv:92%">
+          <div class="piece__inner">
+            <h3>战略管理体系（DSTE）</h3>
+            <p>规划编制 / 战略解码 / 复盘闭环</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">92</span>
+          </div>
+        </div>
+        <div class="piece reveal" style="--lv:90%">
+          <div class="piece__inner">
+            <h3>咨询项目操盘</h3>
+            <p>全流程 / 独立带队 / 回款率 100%</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">90</span>
+          </div>
+        </div>
+        <div class="piece reveal" style="--lv:85%">
+          <div class="piece__inner">
+            <h3>组织管控与重组</h3>
+            <p>组织设计 / 权责界面 / 流程再造</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">85</span>
+          </div>
+        </div>
+        <div class="piece reveal" style="--lv:80%">
+          <div class="piece__inner">
+            <h3>资本运作</h3>
+            <p>港股再融资 / 引战 / 混改 / 并购测算</p>
+            <div class="piece__bar"><i></i></div>
+            <span class="piece__lv">80</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 六、材料整理 -->
+    <section class="section" id="materials">
+      <div class="section__head reveal">
+        <span class="section__idx">伍</span>
+        <h2 class="section__title">材料整理</h2>
+        <p class="section__sub">分门别类的收藏 · 文稿、工具与灵感的归档</p>
+      </div>
+
+      <div class="mat-search reveal">
+        <input type="text" id="matSearch" placeholder="检索材料标题 / 关键词……" aria-label="检索材料" />
+      </div>
+
+      <div class="mat-grid" id="matGrid">
+        <article class="mat" data-type="文稿">
+          <div class="mat__type">文稿</div>
+          <h3 class="mat__title">《山中读书法》</h3>
+          <p class="mat__desc">关于如何在信息洪流中保持深度阅读的方法整理。</p>
+          <div class="mat__foot"><span>PDF · 2.1MB</span><a href="#">查阅</a></div>
+        </article>
+        <article class="mat" data-type="工具">
+          <div class="mat__type">工具</div>
+          <h3 class="mat__title">「纸鸢」CLI 工具</h3>
+          <p class="mat__desc">一款命令行下的静态站点生成小工具，已开源。</p>
+          <div class="mat__foot"><span>GitHub · 开源</span><a href="#">前往</a></div>
+        </article>
+        <article class="mat" data-type="模板">
+          <div class="mat__type">模板</div>
+          <h3 class="mat__title">季度复盘模板</h3>
+          <p class="mat__desc">我常用的复盘框架，包含目标、结果与归因三段式。</p>
+          <div class="mat__foot"><span>Notion · 模板</span><a href="#">复制</a></div>
+        </article>
+        <article class="mat" data-type="灵感">
+          <div class="mat__type">灵感</div>
+          <h3 class="mat__title">设计灵感库</h3>
+          <p class="mat__desc">收集的优秀网页与排版案例，按情绪与风格归档。</p>
+          <div class="mat__foot"><span>图集 · 200+</span><a href="#">浏览</a></div>
+        </article>
+        <article class="mat" data-type="文稿">
+          <div class="mat__type">文稿</div>
+          <h3 class="mat__title">技术写作手册</h3>
+          <p class="mat__desc">从选题到成文的完整方法论，附常见错误清单。</p>
+          <div class="mat__foot"><span>PDF · 1.4MB</span><a href="#">查阅</a></div>
+        </article>
+        <article class="mat" data-type="工具">
+          <div class="mat__type">工具</div>
+          <h3 class="mat__title">效率工具清单</h3>
+          <p class="mat__desc">跨平台的软件与服务推荐，持续更新。</p>
+          <div class="mat__foot"><span>清单 · 更新中</span><a href="#">查看</a></div>
+        </article>
+      </div>
+      <p class="mat-empty" id="matEmpty" hidden>未找到匹配的材料。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__seal">寒山君邸</div>
+    <p class="footer__quote">“ 众鸟高飞尽，孤云独去闲。 ”</p>
+    <p class="footer__copy">© <span id="year"></span> 寒山君 · 山中自有天地宽</p>
+  </footer>
+
+  <a href="#intro" class="to-top" id="toTop" aria-label="返回顶部">上</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
